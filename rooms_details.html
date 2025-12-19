@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}{{ room.title }} - HotelName{% endblock %}
+{% block content %}
+<div class="container room-detail">
+  <div class="left">
+    <img src="{{ room.image.url if room.image else static('images/room-placeholder.jpg') }}" alt="{{ room.title }}">
+  </div>
+  <div class="right">
+    <h2>{{ room.title }}</h2>
+    <p>{{ room.description }}</p>
+    <p><strong>Type:</strong> {{ room.get_room_type_display }}</p>
+    <p><strong>Price:</strong> ₹{{ room.price_per_night }} / night</p>
+    <h3>Book this room</h3>
+    <form method="post" action="{% url 'book' %}">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="btn btn-primary">Reserve</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

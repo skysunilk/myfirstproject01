@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<form method='post' action="/process" enctype="multipart/form-data">
+     {% csrf_token %} 
+     Name : <input type='text' name='txt1'> 
+     File : <input type="file" name="file123"/> 
+    <input type='submit'> 
+</form>
+{% endblock %}

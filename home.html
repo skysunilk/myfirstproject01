@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+
+  <div class="hero-text">
+    <h1>HOTEL ROYAL PALACE</h1>
+    <p>Luxury Stay Experience</p>
+  </div>
+
+  <a href="{% url 'gallery' %}" class="gallery-btn">Gallery</a>
+
+  <div class="booking-bar">
+    <input type="date">
+    <input type="date">
+    <select>
+      <option>1 Guest</option>
+      <option>2 Guest</option>
+      <option>3 Guest</option>
+      <option>4 Guest</option>
+    </select>
+    <button>BOOK NOW</button>
+  </div>
+
+</section>
+{% endblock %}

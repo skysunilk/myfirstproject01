@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Gallery{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Gallery</h1>
+
+    <div class="grid">
+        <img src="{% static '/room1.jpg' %}" >
+        <img src="{% static '/room2.jpg' %}" >
+        <img src="{% static '/room3.jpg' %}" >
+    </div>
+</div>
+{% endblock %}

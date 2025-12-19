@@ -1,0 +1,356 @@
+/* ======================
+   ROOT & RESET
+====================== */
+:root{
+  --primary:#111;
+  --secondary:#f5f5f5;
+  --accent:#c9a24d;
+  --text:#222;
+  --white:#fff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--secondary);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* ======================
+   HEADER & NAVBAR
+====================== */
+.site-header{
+  background:var(--white);
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.site-header .container{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.brand{
+  font-size:22px;
+  font-weight:bold;
+  text-decoration:none;
+  color:var(--primary);
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:var(--text);
+  font-weight:500;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* ======================
+   COMMON CONTAINER
+====================== */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* ======================
+   HOME HERO
+====================== */
+.hero{
+  height:80vh;
+  background:url("/static/images/hotel.png") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+/* ======================
+   ROOMS CARD DESIGN
+====================== */
+.room-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.room-card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.12);
+  transition:.3s;
+}
+
+.room-card:hover{
+  transform:translateY(-8px);
+}
+
+.room-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.room-info{
+  padding:20px;
+}
+
+.room-info h3{
+  margin-bottom:8px;
+}
+
+.room-info p{
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+.room-info h4{
+  margin-bottom:10px;
+  color:var(--accent);
+}
+
+/* ======================
+   BUTTONS
+====================== */
+.btn{
+  display:inline-block;
+  padding:10px 22px;
+  background:var(--primary);
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+  font-size:14px;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:var(--accent);
+  color:#000;
+}
+
+/* ======================
+   PAGINATION
+====================== */
+.pagination{
+  margin-top:40px;
+  text-align:center;
+}
+
+.pagination a{
+  padding:8px 14px;
+  margin:4px;
+  background:#fff;
+  border-radius:4px;
+  text-decoration:none;
+  color:#000;
+  box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+.pagination a.active{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* ======================
+   GALLERY
+====================== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.grid img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  transition:.3s;
+}
+
+.grid img:hover{
+  transform:scale(1.05);
+}
+
+/* ======================
+   FORMS (BOOKING & CONTACT)
+====================== */
+.form-box{
+  max-width:500px;
+  margin:auto;
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.form-box input,
+.form-box textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:25px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.form-box button{
+  width:100%;
+  padding:12px;
+  background:var(#eee);
+  color:#fff;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.form-box button:hover{
+  background:var(--accent);
+  color:#000;
+}
+
+/* ======================
+   FOOTER
+====================== */
+.footer{
+  background: 300px;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+  margin-top:350px;
+}
+
+/* =======================
+   TAJ STYLE FRONT LOOK
+   ======================= */
+
+   body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  /* NAVBAR */
+  header {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: transparent;
+  }
+  
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+  }
+  
+  .book-btn {
+    background: #c9a24d;
+    color: #000;
+    padding: 10px 18px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  /* HERO SECTION */
+  .hero-section {
+    height: 100vh;
+    background: linear-gradient(
+      rgba(0,0,0,0.4),
+      rgba(0,0,0,0.4)
+    ), url("/static/images/hero.jpg") center/cover no-repeat;
+    position: relative;
+  }
+  
+  .hero-text {
+    position: absolute;
+    bottom: 200px;
+    left: 80px;
+    color: #fff;
+  }
+  
+  .hero-text h1 {
+    font-size: 48px;
+    font-weight: 300;
+    letter-spacing: 1px;
+  }
+  
+  .hero-text p {
+    margin-top: 10px;
+    font-size: 18px;
+  }
+  
+  /* GALLERY BUTTON */
+  .gallery-btn {
+    position: absolute;
+    right: 80px;
+    bottom: 230px;
+    background: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+  }
+  
+  /* BOOKING BAR */
+  .booking-bar {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    border-radius: 4px;
+  }
+  
+  .booking-bar input,
+  .booking-bar select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-width: 140px;
+  }
+  
+  .booking-bar button {
+    background: #c9a24d;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
